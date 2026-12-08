@@ -1,3 +1,9 @@
+> [!WARNING]
+> **このリポジトリは 2026 MPW 向けの旧テンプレートです（更新終了・アーカイブ済み）。**
+> 2027 MPW の設計には最新版 **[OpenSUSI/TR-1um_MPW_template_2027](https://github.com/OpenSUSI/TR-1um_MPW_template_2027)** をご使用ください。
+>
+> **Deprecated (2026 MPW):** This repository is archived and read-only. For 2027 MPW chip designs, please use **[OpenSUSI/TR-1um_MPW_template_2027](https://github.com/OpenSUSI/TR-1um_MPW_template_2027)**.
+
 # TR-1um MPW Template
 
 [![check](https://github.com/OpenSUSI/TR-1um_MPW_template/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/OpenSUSI/TR-1um_MPW_template/actions/workflows/check.yml)
